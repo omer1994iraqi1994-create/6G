@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA 5G",
+  "description": "Professional mobile network manager with Smart 4G incoming call protection, Asiacell diagnostics, live signal analyzer, and real speed test.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

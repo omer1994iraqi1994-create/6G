@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NEXORA 5G</string>
+    <string name="tagline">سيد الشبكات الاحترافي</string>
+    <string name="nav_home">HOME</string>
+    <string name="nav_network">NETWORK</string>
+    <string name="nav_analyzer">ANALYZER</string>
+    <string name="nav_speed_test">SPEED TEST</string>
+    <string name="nav_settings">SETTINGS</string>
+</resources>
